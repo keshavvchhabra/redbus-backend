@@ -9,7 +9,7 @@ app.use(cors())
 
 export async function generateBusRoutes(origin, destination) {
     const groq = new Groq({
-        apiKey: process.env.grok_key
+        apiKey: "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"
     });
 
     const prompt = `Generate a JSON array of 5 bus routes between ${origin} and ${destination}. Each route should have the following structure:
